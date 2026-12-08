@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "raju-stha-me",
+  "account_id": "c5da0182ba0f93743f0336180111ce55",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  },
+  "routes": [{ "pattern": "raju.stha.me", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false
+}
