@@ -8,6 +8,6 @@
     "not_found_handling": "single-page-application"
   },
   "routes": [{ "pattern": "raju.stha.me", "custom_domain": true }],
-  "workers_dev": false,
+  "workers_dev": true,
   "preview_urls": false
 }
